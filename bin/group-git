@@ -251,6 +251,7 @@ sub main {
         process_thread( $thread, $opt, $outfh );
     }
 
+    $CWD = $cwd;
     print {$outfh} $cmd_end->() if $cmd_end;
 
     return;
